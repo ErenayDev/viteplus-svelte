@@ -30,5 +30,5 @@
   "overrides": {
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.24.0"
 }
