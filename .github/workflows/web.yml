@@ -27,6 +27,8 @@ jobs:
           node-version: "26.14.0"
           cache: true
       - run: vp install
+      - run: vp check --fix
+      - run: vp test
       - run: vp build
       - name: Deploy to gh-pages
         uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4.9.0
