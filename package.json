@@ -20,7 +20,7 @@
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@typescript/native": "catalog:",
     "svelte": "^5.60.2",
     "typescript": "~6.0.3",
