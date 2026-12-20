@@ -23,3 +23,14 @@ jobs:
       - run: vp check --fix
       - run: vp test
       - run: vp build
+
+      - uses: actions/upload-artifact@v7
+        id: upload-report
+        with:
+          name: vitest-report
+          path: .vitest/
+
+      - name: Link HTML report
+        run: echo "::notice title=Vitest HTML report::$REPORT_URL"
+        env:
+          REPORT_URL: https://viewer.vitest.dev/?url=${{ steps.upload-report.outputs.artifact-url }}

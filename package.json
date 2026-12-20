@@ -13,7 +13,9 @@
     "preview": "vp preview",
     "prepare": "vp config",
     "check": "vp check",
-    "test": "vp test"
+    "test": "vp test",
+    "test:coverage": "vp test run --coverage",
+    "test:ui": "vp test --ui --watch"
   },
   "devDependencies": {
     "@sveltejs/adapter-auto": "^10.0.0",
@@ -23,6 +25,7 @@
     "@types/node": "^26.6.12",
     "@typescript/native": "catalog:",
     "@vitest/coverage-v8": "5.1.2",
+    "@vitest/ui": "^5.1.2",
     "svelte": "^5.61.1",
     "typescript": "~6.0.3",
     "vite": "catalog:",

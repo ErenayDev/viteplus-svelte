@@ -1,4 +1,4 @@
-import { defineConfig } from "vite-plus";
+import { configDefaults, defineConfig } from "vite-plus";
 import { sveltekit } from "@sveltejs/kit/vite";
 
 // After you've configuraed your adapter correctly,
@@ -42,6 +42,7 @@ export default defineConfig({
     // https://vitest.dev/guide/migration/#clearmocks-is-enabled-by-default
     clearMocks: false,
     include: ["src/**/*.test.svelte.ts"],
+    reporters: ['html', ...configDefaults.reporters],
   },
   fmt: {
     svelte: true,
