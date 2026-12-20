@@ -28,6 +28,14 @@ When you want to test your project and added your [Vitest](https://vitest.dev/) 
 vp test
 ```
 
+### Coverage Report
+
+If you want to geneate coverage report with vitest, just run this command, will show you a table:
+
+```sh
+vp test --coverage
+```
+
 ## Building
 
 To create a production version of your app:
