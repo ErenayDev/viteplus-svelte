@@ -45,7 +45,7 @@ export default defineConfig({
     reporters: ['html', ...configDefaults.reporters],
     benchmark: {
       enabled: true,
-      include: ["src/**/*.test.svelte.ts"],
+      include: ["src/benchs/**/*.test.ts"],
     },
   },
   fmt: {
