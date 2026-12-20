@@ -43,6 +43,10 @@ export default defineConfig({
     clearMocks: false,
     include: ["src/**/*.test.svelte.ts"],
     reporters: ['html', ...configDefaults.reporters],
+    benchmark: {
+      enabled: true,
+      include: ["src/**/*.test.svelte.ts"],
+    },
   },
   fmt: {
     svelte: true,

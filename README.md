@@ -44,6 +44,18 @@ Vitest UI is a visual interface for exploring your test results. You can use it 
 vpr test:ui
 ```
 
+More info: https://vitest.dev/guide/ui
+
+### Benchmarking
+
+Vitest lets you write benchmarks alongside your tests using the bench fixture from the [test context](https://vitest.dev/guide/test-context).
+
+```sh
+vpr test:bench
+```
+
+More info: https://vitest.dev/guide/benchmarking
+
 ## Building
 
 To create a production version of your app:

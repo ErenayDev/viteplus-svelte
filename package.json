@@ -15,7 +15,8 @@
     "check": "vp check",
     "test": "vp test",
     "test:coverage": "vp test run --coverage",
-    "test:ui": "vp test --ui --watch"
+    "test:ui": "vp test --ui --watch",
+    "test:bench": "vp test bench"
   },
   "devDependencies": {
     "@sveltejs/adapter-auto": "^10.0.0",

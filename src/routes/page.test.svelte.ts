@@ -8,3 +8,9 @@ test("Multiplier", () => {
   count = 9;
   expect(summed.value).toEqual(10);
 });
+
+test('parsing performance', async ({ bench }) => {
+  await bench('parse', () => {
+    JSON.parse('{"key":"value"}')
+  }).run()
+})
