@@ -17,7 +17,7 @@ vp create github:ErenayDev/viteplus-svelte
 Once you've created a project and installed dependencies with `vp install`, start a development server:
 
 ```sh
-vp dev
+vpr dev
 ```
 
 ## Testing
@@ -25,7 +25,7 @@ vp dev
 When you want to test your project and added your [Vitest](https://vitest.dev/) tests, run this command:
 
 ```sh
-vp test
+vpr test
 ```
 
 ### Coverage Report
@@ -33,7 +33,15 @@ vp test
 If you want to geneate coverage report with vitest, just run this command, will show you a table:
 
 ```sh
-vp test --coverage
+vpr test:coverage
+```
+
+### Vitest UI
+
+Vitest UI is a visual interface for exploring your test results. You can use it interactively while tests run or as a static HTML report for reviewing completed runs.
+
+```sh
+vpr test:ui
 ```
 
 ## Building
@@ -41,7 +49,7 @@ vp test --coverage
 To create a production version of your app:
 
 ```sh
-vp build
+vpr build
 ```
 
 You can preview the production build with `vp preview`.
