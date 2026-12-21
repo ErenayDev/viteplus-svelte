@@ -33,7 +33,7 @@
     "vite-plus": "catalog:"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4000"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001"
   },
   "packageManager": "pnpm@12.30.1"
 }
