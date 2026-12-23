@@ -27,7 +27,7 @@
     "@typescript/native": "catalog:",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/ui": "^5.1.2",
-    "svelte": "^5.62.0",
+    "svelte": "^5.63.0",
     "typescript": "~6.0.3",
     "vite": "catalog:",
     "vite-plus": "catalog:"
