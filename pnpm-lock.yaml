@@ -202,16 +202,16 @@ importers:
     devDependencies:
       '@sveltejs/adapter-auto':
         specifier: ^10.0.0
-        version: 10.0.0(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))
+        version: 10.0.0(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))
       '@sveltejs/adapter-static':
         specifier: ^4.0.1
-        version: 4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))
+        version: 4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))
       '@sveltejs/kit':
         specifier: ^3.5.3
-        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)
+        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^7.3.3
-        version: 7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)
+        specifier: ^7.4.0
+        version: 7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -582,8 +582,8 @@ packages:
       typescript:
         optional: true
 
-  '@sveltejs/vite-plugin-svelte@7.3.3':
-    resolution: {integrity: sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ==}
+  '@sveltejs/vite-plugin-svelte@7.4.0':
+    resolution: {integrity: sha512-axdrLTE4UTT2j7DNJpinwn/ltwKsnwCd+16Bpk1QDrECqbnijL9PBxe4yBduXldJ8PmToGsp1lne+7gFMI+O8g==}
     engines: {node: ^20.19 || ^22.12 || >=24}
     peerDependencies:
       svelte: ^5.46.4
@@ -1592,20 +1592,20 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-auto@10.0.0(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))':
+  '@sveltejs/adapter-auto@10.0.0(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))':
     dependencies:
-      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)
+      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)
 
-  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))':
+  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3))':
     dependencies:
-      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)
+      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)
 
-  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)':
+  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0))(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)(typescript@6.0.3)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.0.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/vite-plugin-svelte': 7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)
+      '@sveltejs/vite-plugin-svelte': 7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)
       cookie: 2.0.1
       devalue: 6.0.4
       esm-env: 1.2.2
@@ -1617,7 +1617,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)':
+  '@sveltejs/vite-plugin-svelte@7.4.0(@voidzero-dev/vite-plus-core@8.4.4001(@types/node@26.6.12)(typescript@6.0.3))(svelte@5.63.0)':
     dependencies:
       obug: 3.0.0
       svelte: 5.63.0
